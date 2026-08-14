@@ -1,0 +1,21 @@
+<map id="Drzewo.h" name="Drzewo.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="172,5,250,32"/>
+<area shape="rect" id="Node000002" href="$_drzewo_8cpp.html" title=" " alt="" coords="5,80,97,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,41,80,82,78,77,168,36"/>
+<area shape="rect" id="Node000003" href="$_kodowanie_8h.html" title=" " alt="" coords="120,80,216,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="198,47,178,81,173,78,194,44"/>
+<area shape="rect" id="Node000005" href="$_kompresja___plikow_8h.html" title=" " alt="" coords="184,155,323,181"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="221,46,253,153,247,155,216,48"/>
+<area shape="rect" id="Node000008" href="$_o_n_plikach_8h.html" title=" " alt="" coords="291,80,387,107"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="248,38,318,77,315,82,245,42"/>
+<area shape="rect" id="Node000004" href="$_kodowanie_8cpp.html" title=" " alt="" coords="49,155,160,181"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="149,120,117,156,113,152,145,117"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="196,115,241,152,237,156,193,119"/>
+<area shape="rect" id="Node000006" href="$_kompresja___plikow_8cpp.html" title=" " alt="" coords="97,229,250,256"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="230,194,189,231,186,227,227,190"/>
+<area shape="rect" id="Node000007" href="$mainwindow_8cpp.html" title=" " alt="" coords="275,229,392,256"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="280,190,322,227,318,231,277,194"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="314,119,270,156,267,152,311,115"/>
+<area shape="rect" id="Node000009" href="$_o_n_plikach_8cpp.html" title=" " alt="" coords="347,155,456,181"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="362,117,393,153,389,156,358,120"/>
+</map>
